@@ -1,7 +1,7 @@
 # PANGROK (Pangan Rakyat OK)
 
 Proyek UAS Pemrograman Web (PBW) — **Tema P02: Harga Pangan di Pasar Tradisional**  
-**Kelompok 5 • Kelas A1** (Inisiator: Muhammad Al Faruq)
+**Kelompok 5 • Kelas A1**
 
 Aplikasi dibangun menggunakan **satu proyek Laravel** (Blade + Bootstrap 5 CDN + Axios CDN tanpa Node.js/npm), REST API di `routes/api.php`, autentikasi token **Laravel Sanctum**, dan basis data **MySQL**.
 
@@ -12,10 +12,10 @@ Aplikasi dibangun menggunakan **satu proyek Laravel** (Blade + Bootstrap 5 CDN +
 | Anggota | Tugas / Modul | Branch | Endpoint / Halaman |
 | --- | --- | --- | --- |
 | Muhammad Al Faruq | Fondasi, Auth (`login`/`logout`), Middleware `CheckRole`, Layout Zine | `main` | `/login`, `/api/login`, `/api/logout`, `/api/me` |
-| Sarina | Master Komoditas | `feat/komoditas` | `/komoditas`, `/api/komoditas` |
-| Hilda | Master Pasar | `feat/pasar` | `/pasar`, `/api/pasar` |
-| Huzaifah | Transaksi Pencatatan Harga | `feat/pencatatan-harga` | `/pencatatan-harga`, `/api/pencatatan-harga` |
-| Fahri | Rekap & Perbandingan Harga | `feat/rekap` | `/rekap`, `/api/rekap` |
+| anggota 2 | Master Komoditas | `feat/komoditas` | `/komoditas`, `/api/komoditas` |
+| anggota 3 | Master Pasar | `feat/pasar` | `/pasar`, `/api/pasar` |
+| anggota 4 | Transaksi Pencatatan Harga | `feat/pencatatan-harga` | `/pencatatan-harga`, `/api/pencatatan-harga` |
+| anggota 5 | Rekap & Perbandingan Harga | `feat/rekap` | `/rekap`, `/api/rekap` |
 
 ---
 
