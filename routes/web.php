@@ -41,13 +41,7 @@ Route::get('/pasar', function () {
 })->name('pasar.index');
 
 Route::get('/pencatatan-harga', function () {
-    return view('pages.placeholder', [
-        'title' => 'Pencatatan Harga',
-        'pic' => 'Huzaifah',
-        'branch' => 'feat/pencatatan-harga',
-        'endpoint' => '/api/pencatatan-harga',
-        'deskripsi' => 'Input dan perbarui harga komoditas harian per pasar tradisional.',
-    ]);
+    return view('pages.pencatatan-harga');
 })->name('pencatatan-harga.index');
 
 Route::get('/rekap', function () {
